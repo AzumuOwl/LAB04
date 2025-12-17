@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>PokeAPI Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6fa;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .input-group {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        input {
+            padding: 10px;
+            font-size: 16px;
+            width: 250px;
+        }
+
+        button {
+            padding: 10px 16px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #ff4757;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background: #e84118;
+        }
+
+        .output-box {
+            text-align: center;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .cards-grid {
+            display: flex;
+            justify-content: center;
+        }
+
+        .pokemon-card {
+            background: white;
+            width: 280px;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .pokemon-card img {
+            width: 120px;
+        }
+
+        .types span {
+            background: #74b9ff;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 20px;
+            margin: 0 4px;
+            font-size: 12px;
+        }
+
+        .stats {
+            text-align: left;
+            margin-top: 10px;
+        }
+    </style>
+<body>
+
+<h1>🔍 ค้นหา Pokémon ด้วย PokeAPI</h1>
+
+<div class="input-group">
+    <input type="text" id="pokemon-search" placeholder="ชื่อ หรือ ID (เช่น pikachu, 25)">
+    <button onclick="runPokemonDemo()">ค้นหา</button>
+</div>
+
+<div id="fetch-output-3" class="output-box">
+    ลองค้นหา Pokémon ที่ชอบ...
+</div>
+
+<div id="pokemon-display" class="cards-grid"></div>
+
+<!-- ลิงก์ไปยังไฟล์ JS -->
+<script src="Pokemon.js"></script>
+
+</body>
+</html>
